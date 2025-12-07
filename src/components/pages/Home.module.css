@@ -1,0 +1,38 @@
+.home {
+  padding: 2rem;
+  background-color: #f0f4f8;
+  min-height: calc(100vh - 80px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.logo {
+  width: 100%;
+  max-width: 245px; /* ajuste conforme quiser */
+  height: auto;
+  margin-bottom: 1.5rem;
+  border-radius: 8px;
+}
+
+.title {
+  font-size: 2.5rem;
+  color: #004080;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #002f5f;
+  font-style: italic;
+  margin-bottom: 1.5rem;
+}
+
+.description {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 600px;
+  line-height: 1.6;
+}

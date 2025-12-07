@@ -1,0 +1,38 @@
+.Jogadores {
+  padding: 2rem;
+  background-color: #f9f9f9;
+  min-height: calc(100vh - 80px);
+}
+
+.pageTitle {
+  color: #004080;
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2.2rem;
+}
+
+.lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.JogadorCard {
+  background: white;
+  padding: 1.2rem;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  border-top: 4px solid #004080;
+}
+
+.JogadorCard h3 {
+  color: #002f5f;
+  margin-bottom: 0.5rem;
+}
+
+.JogadorCard p {
+  color: #555;
+}

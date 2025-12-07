@@ -1,0 +1,9 @@
+/* Footer.module.css */
+.footer {
+  background-color: #002f5f; /* Azul escuro do Cruzeiro */
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.95rem;
+  margin-top: auto;
+}
